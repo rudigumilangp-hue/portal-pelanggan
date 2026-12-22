@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 3,
+  "admins": [],
+  "branches": [],
+  "packages": [],
+  "siteSettings": {
+    "siteName": "HYPERBOOST",
+    "tagline": "Internet Fiber Optik Cepat & Stabil",
+    "logoUrl": "",
+    "heroTitle": "Internet Fiber Optik Stabil untuk Rumah & Usaha Anda",
+    "heroSubtitle": "Nikmati koneksi tanpa batas FUP dengan harga transparan sesuai cabang layanan. Pendaftaran online praktis, survei cepat, dan tim teknisi lokal yang siap membantu.",
+    "heroCtaPrimary": "Daftar Sekarang",
+    "heroCtaSecondary": "Lihat Paket Internet",
+    "aboutTitle": "Tentang HYPERBOOST",
+    "aboutDescription": "Kami membangun jaringan fiber optik yang andal dengan fokus pada kestabilan koneksi, transparansi harga per wilayah, serta pelayanan pelanggan yang mudah dihubungi.",
+    "stats": [
+      {
+        "id": "stat-1",
+        "value": "2.400+",
+        "label": "Pelanggan Aktif",
+        "icon": "users"
+      },
+      {
+        "id": "stat-2",
+        "value": "Fiber Optik",
+        "label": "Jaringan Stabil",
+        "icon": "map"
+      },
+      {
+        "id": "stat-3",
+        "value": "99,5%",
+        "label": "Target Uptime",
+        "icon": "gauge"
+      }
+    ],
+    "featuresTitle": "Keunggulan Layanan Kami",
+    "featuresDescription": "Setiap sambungan dirancang untuk mendukung aktivitas kerja, belajar, dan hiburan keluarga tanpa hambatan kuota maupun biaya tersembunyi.",
+    "features": [
+      {
+        "id": "feat-1",
+        "title": "Tanpa Batas FUP",
+        "description": "Gunakan internet sepuasnya sepanjang bulan tanpa penurunan kecepatan akibat batas pemakaian.",
+        "icon": "zap"
+      },
+      {
+        "id": "feat-2",
+        "title": "Koneksi Fiber Stabil",
+        "description": "Distribusi kabel fiber optik langsung ke lokasi pelanggan untuk menjaga kualitas sinyal dan latensi.",
+        "icon": "wifi"
+      },
+      {
+        "id": "feat-3",
+        "title": "Harga Transparan",
+        "description": "Tarif paket ditampilkan jelas sesuai cabang pemasangan beserta rincian pajak PPN yang berlaku.",
+        "icon": "shield"
+      },
+      {
+        "id": "feat-4",
+        "title": "Teknisi Lokal Siaga",
+        "description": "Penanganan pemasangan dan pemeliharaan dilakukan langsung oleh tim cabang di sekitar area Anda.",
+        "icon": "headphones"
+      }
+    ],
+    "howItWorksTitle": "Alur Pemasangan Mudah",
+    "howItWorksSubtitle": "Cukup tiga langkah sederhana untuk mendapatkan koneksi fiber optik HYPERBOOST di lokasi Anda.",
+    "howItWorksSteps": [
+      {
+        "id": "step-1",
+        "title": "Pilih Cabang & Paket Internet",
+        "description": "Tentukan area pemasangan terdekat untuk melihat pilihan paket dan harga resmi yang berlaku di cabang tersebut."
+      },
+      {
+        "id": "step-2",
+        "title": "Lengkapi Formulir & Titik Lokasi",
+        "description": "Isi data diri sesuai KTP, unggah foto identitas serta tampak depan rumah, lalu sertakan titik koordinat agar survei lebih akurat."
+      },
+      {
+        "id": "step-3",
+        "title": "Survei & Aktivasi Pemasangan",
+        "description": "Tim admin kami akan memverifikasi data dan menghubungi Anda via WhatsApp untuk menjadwalkan instalasi."
+      }
+    ],
+    "coverageTitle": "Area Coverage",
+    "coverageDescription": "Pilih cabang untuk memeriksa ketersediaan jaringan dan langsung melihat daftar paket yang berlaku di wilayah Anda.",
+    "pricingTitle": "Pilihan Paket Internet",
+    "pricingDescription": "Harga paket menyesuaikan dengan wilayah cabang yang dipilih. Semua paket sudah termasuk dukungan pemeliharaan jaringan.",
+    "paymentBannerTitle": "Pembayaran Online Cepat & Praktis",
+    "paymentBannerDescription": "Bayar tagihan bulanan Anda kapan saja melalui dua portal pembayaran resmi HYPERBOOST di bawah ini.",
+    "paymentLinks": [
+      {
+        "id": "pay-1",
+        "label": "bayarwifi.com",
+        "url": "https://bayarwifi.com/",
+        "description": "Portal pembayaran instan tagihan internet"
+      },
+      {
+        "id": "pay-2",
+        "label": "Radius Billing Payment",
+        "url": "https://hyperboost.radiusbilling.com/payment/dashboard",
+        "description": "Dashboard pembayaran resmi HYPERBOOST"
+      }
+    ],
+    "contactTitle": "Hubungi Kami",
+    "contactDescription": "Butuh informasi cakupan area atau konsultasi paket sebelum mendaftar? Tim kami siap membantu Anda.",
+    "phone": "0851-5772-4292",
+    "whatsapp": "6285157724292",
+    "email": "info@hyperboost.id",
+    "address": "Jl. Riung Bandung Raya Blok A4 No. 12, Rancasari, Kota Bandung",
+    "operationalHours": "Senin – Sabtu, 08.00 – 17.00 WIB",
+    "termsAndConditions": "1. Pendaftaran layanan internet HYPERBOOST berlaku untuk lokasi yang masuk dalam jangkauan jaringan fiber optik (Area Coverage) cabang terkait.\n\n2. Calon pelanggan wajib mengisi data diri secara benar sesuai KTP yang masih berlaku, melampirkan foto KTP yang jelas, foto tampak depan lokasi pemasangan, serta titik koordinat akurat.\n\n3. Pengiriman formulir pendaftaran bersifat pengajuan pemasangan baru. Tim admin akan melakukan verifikasi data dan survei ketersediaan port ODP sebelum jadwal instalasi dikonfirmasi.\n\n4. Biaya langganan bulanan mengikuti tarif paket cabang yang dipilih ditambah PPN sesuai ketentuan yang berlaku.\n\n5. Perangkat modem/ONT yang dipinjamkan selama masa berlangganan merupakan milik HYPERBOOST dan wajib dijaga dengan baik.\n\n6. Dengan menyetujui syarat dan ketentuan ini, calon pelanggan memberikan izin kepada tim HYPERBOOST untuk memproses data pendaftaran dan menghubungi melalui WhatsApp atau email yang tercantum.",
+    "registrationWaEnabled": true,
+    "registrationWaAdminNumbers": "6285157724292",
+    "registrationWaDeviceId": "",
+    "registrationWaTemplate": "🔔 *PENDAFTARAN PELANGGAN BARU — HYPERBOOST*\n━━━━━━━━━━━━━━━━━━━━━━\n🆔 *Kode Ref:* {{kode_ref}}\n👤 *Nama:* {{nama}}\n🪪 *NIK:* {{nik}}\n📱 *WhatsApp:* {{whatsapp}}\n📧 *Email:* {{email}}\n━━━━━━━━━━━━━━━━━━━━━━\n🏢 *Cabang:* {{cabang}}\n📦 *Paket:* {{paket}} ({{kecepatan}})\n💰 *Harga Paket:* {{harga}}\n🧾 *PPN:* {{ppn}}\n💵 *Total/Bulan:* *{{total}}*\n━━━━━━━━━━━━━━━━━━━━━━\n📍 *Alamat:* {{alamat}}\n🛰️ *Koordinat:* {{koordinat}}\n🗺️ *Google Maps:* {{maps_url}}\n🕒 *Waktu Daftar:* {{waktu}}\n━━━━━━━━━━━━━━━━━━━━━━\n_Data pendaftaran telah tersimpan di sistem HYPERBOOST._"
+  },
+  "registrations": [],
+  "sessions": []
+}

@@ -1,0 +1,6 @@
+{
+  "name": "HYPERBOOST Internet Portal",
+  "description": "Website resmi ISP HYPERBOOST dengan katalog paket internet per cabang, pembayaran online, area coverage, dan formulir pendaftaran pelanggan dengan koordinat Google Maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
